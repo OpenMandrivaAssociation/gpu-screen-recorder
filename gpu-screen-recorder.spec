@@ -6,7 +6,7 @@
 %define devname %mklibname -d gpu-screen-recorder
 
 Name: gpu-screen-recorder
-Version: 6.1.6
+Version: 6.2.1
 Release: 1
 Summary: This is a screen recorder that has minimal impact on system performance.
 Url: https://git.dec05eba.com/gpu-screen-recorder/about/
@@ -65,6 +65,7 @@ Provides:   %{name}-devel = %{EVRD}
 This package contains development files for %{name}.
 
 %files
+%license %{_datadir}/licenses/gpu-screen-recorder/LICENSE*
 %{_bindir}/gpu-screen-recorder
 %{_bindir}/gsr-kms-server
 %{_bindir}/gsr-cli
